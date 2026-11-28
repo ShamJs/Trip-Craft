@@ -1,0 +1,288 @@
+#bodyHome{
+    position: relative;
+    margin: 0;
+    background-image: url('sky12.png');
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;
+    background-size: cover;
+    min-height: 100vh
+}
+#sideBar{
+    position: fixed;
+    width: 200px;
+    border-radius: 10px;
+    background: linear-gradient(#252b50,#343957,#454563,#55516f,#393c5e,#252b4c,#171e3b);
+    box-shadow: 2px 1px 15px rgba(236, 236, 232, 0.849) ;
+    text-align: center;
+    height: 100vh;
+    top: 0;
+    left: 0;
+    box-sizing: border-box;
+}
+#body{
+    margin-left: 200px;
+    width: calc(100% - 200px);
+    min-height: 100vh;
+    box-sizing: border-box;
+}
+#img-title{
+    display:flex;
+    gap:10px;
+    margin-top: 40px;
+}
+#img{
+    width: 60px;
+    height: 160px;
+}
+#title{
+    font-size: 25px;
+    color: rgba(252, 193, 85, 0.767);
+    text-shadow: -1px 0px 5px rgb(204, 198, 156);
+    
+}
+#desc{
+    margin-top: -30px;
+    color: rgba(246, 246, 248, 0.904);
+    font-size: 25px;
+}
+#line{
+    margin-left: auto;
+    margin-right: auto;
+    width: 80%;
+    height: 2px;
+    background-color: rgba(218, 171, 72, 0.678);
+    box-shadow: 1px 1px 4px rgb(255, 255, 247);
+}
+.buttSide{
+    color: white;
+    font-size: 25px;
+    margin: 0;
+}
+#dep{
+    text-align: center;
+    width: 90%;
+    height: 50px;
+    background-color: rgba(231, 231, 231, 0.459);
+    border-style: solid;
+    border-color: rgba(51, 51, 87, 0.596);
+    border-radius: 10px;
+    box-shadow: 1px -2px 10px rgb(82, 79, 99);
+    text-shadow: 0px 4px 4px rgb(27, 27, 54);
+}
+a{
+    text-decoration: none;
+}
+#div-butt{
+    display: flex;
+    flex-direction:column;
+    gap: 40px;
+    align-items: center;
+}
+#small{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    min-width: 0;
+}
+
+#title-page{
+    margin: 60px 0 30px;
+    text-align: center;
+    font-size: 45px;
+    color: rgba(243, 234, 182, 0.884);
+    text-shadow: 1px 0px 5px rgb(233, 235, 241);
+}
+
+#allClice{
+    display: flex;
+    gap: 130px;
+    margin: 0;
+    width: 100%;
+    justify-content: center;
+}
+
+.clice-date{
+    flex: 1 1 0;
+    max-width: 300px;
+    min-width: 0;
+    box-sizing: border-box;
+
+    color:rgb(34, 34, 87);
+    font-weight: bold;
+    background: linear-gradient(to right,#343957,#77758f,#c9b9bd,#eee0d1,#a99caf,#626582,#343957);
+    display: flex;
+    flex-direction: column;
+    gap:10px;
+    border-radius:100px;
+    border-color: #fcfcff57;
+    width: 250px;
+    height: 110px;
+    font-size: 25px;
+    justify-content: center;
+    align-items: center;
+    box-shadow:0px 0px 30px rgb(231, 227, 217);
+    border-style: solid;
+}
+p{
+    margin: 0;
+}
+
+#back{
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 600px;
+    gap: 30px;
+    padding: 0 30px;
+    width: 100%;
+    box-sizing: border-box;
+    align-items: start;
+}
+#time{
+    margin-top: 5px;
+    border-radius: 15px;
+    background-image: url('Londono.png');
+    background-position: bottom;
+    background-repeat: no-repeat;
+    width: 100%;
+    box-sizing: border-box;
+    color: aliceblue;
+    height: 55%;
+}
+#header{
+    display: flex;
+    font-size: 30px;
+
+}
+#month-year{
+    display: flex;
+    gap:20px;
+    margin-left: 30px;
+    margin-top: 15px;
+}
+.month{
+    color: rgb(13, 13, 75);
+    font-weight: bold;
+    text-shadow: 1px 1px 5px rgb(55, 64, 80);
+}
+.year{
+    color: rgba(235, 235, 247, 0.808);
+    font-weight: bold;
+    text-shadow: 1px 1px 5px rgb(3, 2, 58);
+}
+#rtl{
+    display: flex;
+    gap: 55px;
+    align-items: end;
+    margin-left: 150px;
+    color: #160a66;
+    font-weight: bold;
+    
+}
+.two-rtl{
+    text-align: center;
+    background: linear-gradient(to right,#6a7194,#9f9eb4,#bbb4b6,#eee0d1,#a99caf,#848899,#6762a7);
+    border-radius: 50px 50px 50px 50px;
+    height: 40px;
+    width: 45px;
+    box-shadow:0px 0px 5px rgb(91, 103, 155);
+}
+#day{
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+    color: #0f0642;
+    font-weight: bold;
+    font-size: 18px;
+    background-color: rgba(199, 202, 231, 0.705);
+    padding: 5px;
+    border-radius: 20px 20px 1px 1px;
+    border:0.5px #a2a1a7;
+    border-style:groove ;
+}
+#dates{
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+}
+.date{
+    display: flex;
+    font-size: 18px;
+    width: 20px;
+    height: 56px;
+    justify-content: center;
+    font-weight: bold;
+    color: #1c1646;
+    margin-left: 30px;
+}
+.ii{
+    display: flex;
+    color: #cfc9c9;
+    background-color: rgba(51, 31, 105, 0.534);
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    height: 50px;
+    width: 50px;
+    margin-top: -15px;
+    margin-left: 15px;
+    border-radius: 35px 35px;
+}
+.num{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0px 0px 10px rgb(224, 226, 197);
+    width: 10px;
+    height: 49px;
+    text-align: center;
+    border-radius: 10px;
+}
+#right{
+    display: flex;
+    flex-direction: column;
+    position: fixed;
+    top: 7px;
+    right: 50px;
+    height: calc(100vh - 14px);
+    width: 600px;
+    gap: 5px;
+}
+#dest{
+    margin-top: 0;
+    border-radius: 15px;
+    background-image: url('plane.png');
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 100%;
+    box-sizing: border-box;
+    color: rgb(225, 229, 233);
+}
+#image{
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+.img{
+    width: 130px;
+    height: 170px;
+}
+#textDiv{
+    color: #1c1646;
+    font-size: 25px;
+    font-weight: bold;
+
+}#head{
+    display: flex;
+    margin-top: 30px;
+    gap: 220px;
+    margin-left: -170px;
+}
+#view{
+    color: #f5f5f7;
+    height: 45px;
+    width: 100px;
+    font-size: 17px;
+    font-weight: bold;
+    border-radius: 25px;
+    background: linear-gradient(to right,rgb(114, 114, 190),rgb(211, 189, 202),rgb(128, 128, 175),rgb(112, 112, 141),rgb(158, 163, 194),rgb(125, 128, 145));
+    box-shadow: 0px 0px 5px rgb(7, 3, 22);
+}
